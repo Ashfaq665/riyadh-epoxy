@@ -21,9 +21,9 @@
       line-height: 1.6;
     }
     header {
-      padding: 48px 20px;
+      padding: 64px 20px;
       text-align: center;
-      background: linear-gradient(135deg, #111827, #1f2937);
+      background: linear-gradient(rgba(15, 23, 42, 0.72), rgba(15, 23, 42, 0.88)), url("hero.jpg") center / cover no-repeat;
       border-bottom: 1px solid #334155;
     }
     header h1 { font-size: 2rem; margin-bottom: 8px; }
@@ -46,10 +46,17 @@
     }
     .card {
       background: var(--card);
-      padding: 20px;
       border-radius: 12px;
+      overflow: hidden;
       border: 1px solid #334155;
     }
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      display: block;
+    }
+    .card-body { padding: 18px; }
     .card h3 { color: var(--accent); margin-bottom: 6px; font-size: 1.05rem; }
     .card p { color: var(--muted); font-size: 0.95rem; }
     footer {
@@ -65,7 +72,7 @@
   <header>
     <h1>Royal Flooring</h1>
     <p>Epoxy, Colored &amp; Stamped Concrete, Screed, Microcement &amp; Vinyl Flooring across Riyadh (with &amp; without materials).</p>
-    <a class="btn" href="https://wa.me/966551039487?text=Hello%20Royal%20Flooring%2C%20I%20need%20a%20quote%20in%20Riyadh." target="_blank" rel="noopener">
+    <a class="btn" href="https://wa.me/966551039487?text=Hello%20Royal%20Flooring%2C%20I%20need%20a%20quote%20in%20Riyadh">
       WhatsApp Quote
     </a>
   </header>
@@ -74,20 +81,32 @@
     <h2>Our Services</h2>
     <div class="grid">
       <div class="card">
-        <h3>Epoxy Flooring</h3>
-        <p>Durable, glossy, and industrial-grade coatings for garages, showrooms, and warehouses.</p>
+        <img src="warehouse.jpg" alt="Epoxy Flooring in Riyadh" />
+        <div class="card-body">
+          <h3>Epoxy Flooring</h3>
+          <p>Durable, glossy, and industrial-grade coatings for garages, showrooms, and warehouses.</p>
+        </div>
       </div>
       <div class="card">
-        <h3>Colored &amp; Stamped Concrete</h3>
-        <p>Decorative outdoor and indoor finishes tailored for villas, courtyards, and walkways.</p>
+        <img src="parking.jpg" alt="Colored and Stamped Concrete" />
+        <div class="card-body">
+          <h3>Colored &amp; Stamped Concrete</h3>
+          <p>Decorative outdoor and indoor finishes tailored for villas, courtyards, and walkways.</p>
+        </div>
       </div>
       <div class="card">
-        <h3>Screed &amp; Self-Leveling</h3>
-        <p>Level, fan, rugged, and combed screed plus smooth self-leveling prep work.</p>
+        <img src="factory.jpg" alt="Screed and Self-Leveling" />
+        <div class="card-body">
+          <h3>Screed &amp; Self-Leveling</h3>
+          <p>Level, fan, rugged, and combed screed plus smooth self-leveling prep work.</p>
+        </div>
       </div>
       <div class="card">
-        <h3>Microcement &amp; Vinyl</h3>
-        <p>Seamless modern surfaces and practical vinyl installations across Al Olaya, Al Naseem, Al Khaleej &amp; all Riyadh districts.</p>
+        <img src="polishing.jpg" alt="Microcement and Vinyl" />
+        <div class="card-body">
+          <h3>Microcement &amp; Vinyl</h3>
+          <p>Seamless modern surfaces and practical vinyl installations across Riyadh.</p>
+        </div>
       </div>
     </div>
   </main>
